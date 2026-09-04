@@ -35,8 +35,10 @@ npm-debug.log*
 !.vscode/extensions.json
 
 
-ficha.txt
+ficha.md
 jelp.md
-otro.txt
+otro.md
 terminal.md
+lab3.md
+.obsidian
 

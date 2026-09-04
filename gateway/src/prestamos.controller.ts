@@ -1,6 +1,11 @@
-/* eslint-disable @typescript-eslint/no-unsafe-member-access */
-import { Controller, Get, Headers } from '@nestjs/common';
-import { revisarToken } from './token';
+import {
+  Controller,
+  ForbiddenException,
+  Get,
+  Headers,
+  UnauthorizedException,
+} from '@nestjs/common';
+import { estaEnGrupo, tieneScope, verificar } from './auth/verificador';
 
 @Controller('v1/prestamos')
 export class PrestamosController {
@@ -8,12 +13,28 @@ export class PrestamosController {
   async listar(
     @Headers('authorization') authorization?: string,
   ): Promise<unknown> {
-    // Delegamos la validación a nuestra función centralizada
-    // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
-    const usuario = revisarToken(authorization);
-    console.log(
-      `[gateway] deja pasar a ${usuario.name} (${usuario.sub}) a préstamos`,
-    );
+    // ── autenticación: ¿este token es de fiar? ──
+    let claims;
+    try {
+      claims = await verificar(authorization);
+    } catch (e) {
+      throw new UnauthorizedException((e as Error).message); // → 401
+    }
+
+    // ── autorización: ¿tiene el scope necesario? ──
+    if (!tieneScope(claims, 'biblioteca/libros.leer')) {
+      throw new ForbiddenException(
+        'te falta el permiso biblioteca/libros.leer',
+      ); // → 403
+    }
+
+    // ── autorización: ¿pertenece al grupo bibliotecarios? ──
+    if (!estaEnGrupo(claims, 'bibliotecarios')) {
+      throw new ForbiddenException('debes pertenecer al grupo bibliotecarios'); // → 403
+    }
+
+    // eslint-disable-next-line @typescript-eslint/no-unsafe-member-access
+    console.log(`[gateway] deja pasar a ${claims.sub} a préstamos`);
 
     // Mantenemos el puerto 3002 que es el del microservicio de préstamos
     const respuesta = await fetch('http://localhost:3002/prestamos');
