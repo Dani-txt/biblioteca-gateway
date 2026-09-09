@@ -1,0 +1,194 @@
+{
+  "generado": "2026-09-08T01:08:23.176Z",
+  "fuente": "google-books:horror cósmico",
+  "sinopsis": "openai/gpt-oss-20b",
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Cómo escribir terror cósmico",
+      "autor": "Ana Mafalda Damião",
+      "anio": 2025,
+      "paginas": 91,
+      "categoria": "language arts & disciplines",
+      "isbn13": null,
+      "sinopsis": "Descubre cómo crear atmósferas de terror cósmico, mezclando horror y filosofía existencial.",
+      "ejemplares": 1
+    },
+    {
+      "id": 2,
+      "titulo": "Dagón",
+      "autor": "H. P. Lovecraft",
+      "anio": 2026,
+      "paginas": 47,
+      "categoria": "fiction",
+      "isbn13": null,
+      "sinopsis": "Relato del mítico monstruo Dagón, con sus tentáculos y la amenaza de la desintegración.",
+      "ejemplares": 2
+    },
+    {
+      "id": 3,
+      "titulo": "La Guerra Cósmica",
+      "autor": "Moises Maldonado Calderon",
+      "anio": 2022,
+      "paginas": 80,
+      "categoria": "young adult fiction",
+      "isbn13": null,
+      "sinopsis": "Una guerra épica donde fuerzas cósmicas y humanos se enfrentan por el destino del universo.",
+      "ejemplares": 3
+    },
+    {
+      "id": 4,
+      "titulo": "Actas del II Congreso Anual Internacional de Estudiantes de Doctorado de la Universidad Miguel Hernández de Elche (CAIED)",
+      "autor": "Alba López Caravaca",
+      "anio": 0,
+      "paginas": 754,
+      "categoria": "technology & engineering",
+      "isbn13": "9788418177279",
+      "sinopsis": "Actas detalladas del II Congreso de Doctorado, con debates académicos y perspectivas interdisciplinarias.",
+      "ejemplares": 4
+    },
+    {
+      "id": 5,
+      "titulo": "El Horror de Dunwich",
+      "autor": "H.P. Lovecraft",
+      "anio": 2024,
+      "paginas": 83,
+      "categoria": "fiction",
+      "isbn13": "9786561333986",
+      "sinopsis": "La ciudad de Dunwich alberga un antiguo horror, donde la realidad se desmorona.",
+      "ejemplares": 1
+    },
+    {
+      "id": 6,
+      "titulo": "Horror cósmico",
+      "autor": "H P Lovecraft",
+      "anio": 2026,
+      "paginas": 0,
+      "categoria": "fiction",
+      "isbn13": "9798233503672",
+      "sinopsis": "Explora los límites del horror cósmico, donde el conocimiento provoca locura.",
+      "ejemplares": 2
+    },
+    {
+      "id": 7,
+      "titulo": "Ser justo en un mundo injusto (Las 4 virtudes estoicas 3)",
+      "autor": "Ryan Holiday",
+      "anio": 2024,
+      "paginas": 342,
+      "categoria": "self-help",
+      "isbn13": "9788417992897",
+      "sinopsis": "Guía para mantener la justicia personal frente a la injusticia global.",
+      "ejemplares": 3
+    },
+    {
+      "id": 8,
+      "titulo": "Horror Cósmico",
+      "autor": "Victor Hugo Tirado Castillo",
+      "anio": 2025,
+      "paginas": 0,
+      "categoria": "fiction",
+      "isbn13": "9798279365777",
+      "sinopsis": "El relato presenta una visión única del horror cósmico, entre mito y realidad.",
+      "ejemplares": 4
+    },
+    {
+      "id": 9,
+      "titulo": "La ira de N'kai",
+      "autor": "Josh Reynolds",
+      "anio": 2021,
+      "paginas": 322,
+      "categoria": "fiction",
+      "isbn13": "9788445012062",
+      "sinopsis": "N'kai despierta, su ira amenaza la existencia y la humanidad.",
+      "ejemplares": 1
+    },
+    {
+      "id": 10,
+      "titulo": "El libro negro",
+      "autor": "Dross",
+      "anio": 2019,
+      "paginas": 210,
+      "categoria": "fiction",
+      "isbn13": "9789508701589",
+      "sinopsis": "El libro negro reúne historias de miedo y curiosidades sobre lo oculto.",
+      "ejemplares": 2
+    },
+    {
+      "id": 11,
+      "titulo": "La Sombra Sobre Innsmouth",
+      "autor": "H.P. Lovecraft",
+      "anio": 2025,
+      "paginas": 122,
+      "categoria": "fiction",
+      "isbn13": "9786561336260",
+      "sinopsis": "La sombra sobre Innsmouth revela secretos siniestros en la costa del Atlántico.",
+      "ejemplares": 3
+    },
+    {
+      "id": 12,
+      "titulo": "Angustiante Llamado del Universo",
+      "autor": "Juan Manuel Vallejo Tapia",
+      "anio": 2025,
+      "paginas": 456,
+      "categoria": "antiques & collectibles",
+      "isbn13": null,
+      "sinopsis": "El llamado del universo expone la angustia que surge al enfrentar lo desconocido.",
+      "ejemplares": 4
+    },
+    {
+      "id": 13,
+      "titulo": "Los mitos de Cthulhu de Lovecraft por Esteban Maroto",
+      "autor": "Esteban Maroto Torres",
+      "anio": 2016,
+      "paginas": 45,
+      "categoria": "comics & graphic novels",
+      "isbn13": "9788416693337",
+      "sinopsis": "Mitos de Cthulhu reinterpretados con ilustraciones vibrantes y detalladas.",
+      "ejemplares": 1
+    },
+    {
+      "id": 14,
+      "titulo": "Las puertas del abismo",
+      "autor": "A.P. Rossellot'h",
+      "anio": 2025,
+      "paginas": 168,
+      "categoria": "fiction",
+      "isbn13": null,
+      "sinopsis": "Las puertas del abismo invitan a explorar realidades oscuras más allá de la comprensión.",
+      "ejemplares": 2
+    },
+    {
+      "id": 15,
+      "titulo": "El culto a la Reina Araña",
+      "autor": "S. A. Sidor",
+      "anio": 2023,
+      "paginas": 365,
+      "categoria": "fiction",
+      "isbn13": "9788445015544",
+      "sinopsis": "El culto a la Reina Araña narra la ascensión de un ser teísta y terrorífico.",
+      "ejemplares": 3
+    },
+    {
+      "id": 16,
+      "titulo": "El día perdido y otros relatos de C.F. y terror paranormal",
+      "autor": "Jorge Martínez Villaseñor",
+      "anio": 2000,
+      "paginas": 344,
+      "categoria": "horror tales, mexican",
+      "isbn13": null,
+      "sinopsis": "El día perdido y otros relatos mezclan terror paranormal con narrativa contemporánea.",
+      "ejemplares": 4
+    },
+    {
+      "id": 17,
+      "titulo": "Antología de cuentos e historias mínimas, siglos XIX y XX",
+      "autor": "Miguel Díez Rodríguez",
+      "anio": 2002,
+      "paginas": 454,
+      "categoria": "short stories",
+      "isbn13": null,
+      "sinopsis": "Antología de cuentos breves que capturan la esencia de los siglos XIX y XX.",
+      "ejemplares": 1
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "generado": "2026-09-08T01:08:23.176Z",
+  "fuente": "google-books:horror cósmico",
+  "sinopsis": "openai/gpt-oss-20b",
+  "prestamos": [
+    {
+      "id": 1,
+      "libroId": 1,
+      "usuarioSub": "14b8d4f8-c0e1-7071-8ce9-47d86a0f4f42",
+      "desde": "2026-08-25",
+      "hasta": "2026-09-08",
+      "devuelto": true
+    },
+    {
+      "id": 2,
+      "libroId": 4,
+      "usuarioSub": "14b8d4f8-c0e1-7071-8ce9-47d86a0f4f42",
+      "desde": "2026-08-26",
+      "hasta": "2026-09-09",
+      "devuelto": false
+    },
+    {
+      "id": 3,
+      "libroId": 7,
+      "usuarioSub": "14b8d4f8-c0e1-7071-8ce9-47d86a0f4f42",
+      "desde": "2026-08-27",
+      "hasta": "2026-09-10",
+      "devuelto": false
+    },
+    {
+      "id": 4,
+      "libroId": 10,
+      "usuarioSub": "14b8d4f8-c0e1-7071-8ce9-47d86a0f4f42",
+      "desde": "2026-08-28",
+      "hasta": "2026-09-11",
+      "devuelto": false
+    },
+    {
+      "id": 5,
+      "libroId": 13,
+      "usuarioSub": "14b8d4f8-c0e1-7071-8ce9-47d86a0f4f42",
+      "desde": "2026-08-29",
+      "hasta": "2026-09-12",
+      "devuelto": true
+    },
+    {
+      "id": 6,
+      "libroId": 16,
+      "usuarioSub": "00000000-0000-4000-8000-000000000001",
+      "desde": "2026-08-30",
+      "hasta": "2026-09-13",
+      "devuelto": false
+    },
+    {
+      "id": 7,
+      "libroId": 2,
+      "usuarioSub": "00000000-0000-4000-8000-000000000001",
+      "desde": "2026-08-31",
+      "hasta": "2026-09-14",
+      "devuelto": false
+    },
+    {
+      "id": 8,
+      "libroId": 5,
+      "usuarioSub": "00000000-0000-4000-8000-000000000001",
+      "desde": "2026-09-01",
+      "hasta": "2026-09-15",
+      "devuelto": false
+    }
+  ]
+}
